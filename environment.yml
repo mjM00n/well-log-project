@@ -1,0 +1,25 @@
+name: well-log-ml
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.13
+  - pandas
+  - requests
+  - beautifulsoup4
+  - scikit-learn
+  - matplotlib
+  - pip
+  - pip:
+    - lasio
+    - welly
+
+# To create the environment, run:
+# conda env create --file environment.yml
+
+# To update the environment, run:
+# conda env update --file environment.yml --prune 
+
+# To activate/deactivate the environment, run:
+# conda activate well-log-ml
+# conda deactivate

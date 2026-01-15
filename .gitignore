@@ -1,0 +1,7 @@
+# --- Data ---
+data/
+logs/
+
+# --- Python Environment ---
+venv/
+.env
